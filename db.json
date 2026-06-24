@@ -1,0 +1,95 @@
+{
+  "students": [
+    {
+      "name": "joye",
+      "email": "ajoy@gmail.com",
+      "course": "new java",
+      "id": "1"
+    },
+    {
+      "name": "joy daveei",
+      "email": "ajoy@gmail.com",
+      "course": "new coursess",
+      "id": "2"
+    },
+    {
+      "name": "joy davi",
+      "email": "ajoy@gmail.com",
+      "course": "new course",
+      "id": "3"
+    },
+    {
+      "name": "joy davi",
+      "email": "ajoy@gmail.com",
+      "course": "new course",
+      "id": "5"
+    },
+    {
+      "name": "jithin",
+      "email": "ajoy@gmail.com",
+      "course": "new course",
+      "id": "6"
+    },
+    {
+      "name": "jithin",
+      "email": "ajoy@gmail.com",
+      "course": "new course",
+      "id": "7"
+    },
+    {
+      "name": "jithin",
+      "email": "ajoy@gmail.com",
+      "course": "new course",
+      "id": "8"
+    },
+    {
+      "name": "jithin",
+      "email": "ajoy@gmail.com",
+      "course": "new course",
+      "id": "9"
+    },
+    {
+      "name": "jithin",
+      "email": "ajoy@gmail.com",
+      "course": "new course",
+      "id": "10"
+    },
+    {
+      "name": "jithin",
+      "email": "ajoy@gmail.com",
+      "course": "new course",
+      "id": "11"
+    },
+    {
+      "name": "jithin",
+      "email": "ajoy@gmail.com",
+      "course": "new course",
+      "id": "12"
+    },
+    {
+      "name": "joy davi",
+      "email": "ajoy@gmail.com",
+      "course": "new course",
+      "id": "13"
+    },
+    {
+      "name": "riya",
+      "email": "riya@gmail.com",
+      "course": "node js",
+      "id": "14"
+    },
+    {
+      "name": "joy davi",
+      "email": "ajoy@gmail.com",
+      "course": "new course",
+      "id": "FukswF9Zt5E"
+    },
+    {
+      "name": "ayshasahva ",
+      "email": "sahva@gmail.com",
+      "course": "javscript",
+      "id": "bhbpA-q-VmM"
+    } 
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
